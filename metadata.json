@@ -1,0 +1,5 @@
+{
+  "name": "Alpha积分记账",
+  "description": "基于日历的积分与USDT记账软件，支持AI自然语言录入与自动计算。",
+  "requestFramePermissions": []
+}
